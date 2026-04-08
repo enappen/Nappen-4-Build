@@ -1,0 +1,7 @@
+/* CSS written by Emily Nappen */
+
+/* Global STYLES (MOBILE FIRST) */
+body {
+    display: grid;
+    grid-template-columns: 1fr;
+}
